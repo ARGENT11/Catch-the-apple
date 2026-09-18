@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="Catch the apple"
-config/features=PackedStringArray("4.6", "GL Compatibility")
+run/main_scene="uid://7teynwcxw7cq"
+config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*uid://dlv2ltxdfc5y"
 
 [display]
 
@@ -24,12 +29,17 @@ window/stretch/mode="canvas_items"
 
 enabled=PackedStringArray("res://addons/GitGodot/plugin.cfg")
 
+[global_group]
+
+basket=""
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"

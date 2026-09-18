@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://caabeghpp22a7"]
+
+[ext_resource type="Script" uid="uid://boibjpbpxu2me" path="res://scripts/win.gd" id="1_r4oei"]
+[ext_resource type="Texture2D" uid="uid://n36ijqh07r3k" path="res://sprites/pixel/apple tree.png" id="2_826fv"]
+
+[node name="win" type="Control" unique_id=861248996]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r4oei")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=597905714]
+position = Vector2(239.99998, 319.24994)
+scale = Vector2(1.9999999, 1.985938)
+texture = ExtResource("2_826fv")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1937773603]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 400.0
+offset_right = 360.0
+offset_bottom = 500.0
+
+[node name="winLabel" type="Label" parent="VBoxContainer" unique_id=172922089]
+layout_mode = 2
+text = "YOU WIN!"
+horizontal_alignment = 1
+
+[node name="retryButton" type="Button" parent="VBoxContainer" unique_id=774192291]
+layout_mode = 2
+text = "Play Again"
+
+[node name="menuButton" type="Button" parent="VBoxContainer" unique_id=1145749649]
+layout_mode = 2
+text = "Main Menu"

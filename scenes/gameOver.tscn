@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://beagepil262mp"]
+
+[ext_resource type="Script" uid="uid://bk15wdnfung46" path="res://scripts/gameOver.gd" id="1_ouftm"]
+[ext_resource type="Texture2D" uid="uid://n36ijqh07r3k" path="res://sprites/pixel/apple tree.png" id="2_dh54o"]
+
+[node name="gameOver" type="Control" unique_id=2128003064]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ouftm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1077218488]
+position = Vector2(237.24998, 319.99997)
+scale = Vector2(1.9979167, 1.98125)
+texture = ExtResource("2_dh54o")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=369731226]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 400.0
+offset_bottom = -140.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="titleLabel" type="Label" parent="VBoxContainer" unique_id=1630593661]
+layout_mode = 2
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="retryButton" type="Button" parent="VBoxContainer" unique_id=840324269]
+layout_mode = 2
+text = "Play Again"
+
+[node name="menuButton" type="Button" parent="VBoxContainer" unique_id=622172892]
+layout_mode = 2
+text = "Main Menu"
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer" unique_id=367462805]
+layout_mode = 2
+color = Color(1, 0, 0, 1)

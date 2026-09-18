@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ciscyy10yi454"]
+
+[ext_resource type="Script" uid="uid://bmsc74qlcdywh" path="res://scripts/apple.gd" id="1_sc0qb"]
+[ext_resource type="Texture2D" uid="uid://copkl6q2ncjkc" path="res://sprites/pixel/apple.png" id="2_7vr8k"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_oqj0a"]
+radius = 7.0
+
+[node name="apple" type="Area2D" unique_id=1769172858]
+script = ExtResource("1_sc0qb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=689865609]
+shape = SubResource("CircleShape2D_oqj0a")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1100072548]
+scale = Vector2(0.75, 0.78125)
+texture = ExtResource("2_7vr8k")

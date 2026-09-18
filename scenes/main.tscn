@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bto7c46s7rl41"]
+
+[ext_resource type="Script" uid="uid://clths5jl3ndhr" path="res://scripts/main.gd" id="1_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://n36ijqh07r3k" path="res://sprites/pixel/apple tree.png" id="2_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://3cwlp8i7y2cv" path="res://scenes/basket.tscn" id="2_sugp2"]
+
+[node name="main" type="Node2D" unique_id=1514248686]
+script = ExtResource("1_0wfyh")
+
+[node name="background" type="Sprite2D" parent="." unique_id=195849349]
+position = Vector2(240.28125, 319.125)
+scale = Vector2(2.0059898, 2.011719)
+texture = ExtResource("2_jyhfs")
+
+[node name="Basket" parent="." unique_id=2040592164 instance=ExtResource("2_sugp2")]
+
+[node name="apples" type="Node2D" parent="." unique_id=872610790]
+
+[node name="spawntimer" type="Timer" parent="." unique_id=279867253]
+
+[node name="speedtimer" type="Timer" parent="." unique_id=156073577]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=721864264]
+
+[node name="scorelabel" type="Label" parent="CanvasLayer" unique_id=1701471054]
+offset_left = 29.0
+offset_top = 37.0
+offset_right = 69.0
+offset_bottom = 60.0
+
+[node name="liveslabel" type="Label" parent="CanvasLayer" unique_id=1242380865]
+offset_left = 398.0
+offset_top = 32.0
+offset_right = 438.0
+offset_bottom = 55.0

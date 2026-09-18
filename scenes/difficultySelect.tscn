@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://dh10hs4vvxchk"]
+
+[ext_resource type="Script" uid="uid://ccimfceo0xthx" path="res://scripts/difficulty_select.gd" id="1_o7uf6"]
+[ext_resource type="Texture2D" uid="uid://n36ijqh07r3k" path="res://sprites/pixel/apple tree.png" id="2_rcy3w"]
+
+[node name="Control" type="Control" unique_id=491937859]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 306.0
+offset_bottom = 280.0
+script = ExtResource("1_o7uf6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1174782536]
+position = Vector2(241.93747, 318.81247)
+scale = Vector2(2.0088544, 2.0011723)
+texture = ExtResource("2_rcy3w")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=70281812]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 60.0
+offset_right = 483.0
+offset_bottom = 640.0
+alignment = 1
+
+[node name="EasyButton" type="Button" parent="VBoxContainer" unique_id=1466991653]
+layout_mode = 2
+text = "Easy"
+
+[node name="MediumButton" type="Button" parent="VBoxContainer" unique_id=1623286587]
+layout_mode = 2
+text = "Medium"
+
+[node name="HardButton" type="Button" parent="VBoxContainer" unique_id=1717163975]
+layout_mode = 2
+text = "Hard"
+
+[node name="EndlessButton" type="Button" parent="VBoxContainer" unique_id=1626744402]
+layout_mode = 2
+text = "Endless"

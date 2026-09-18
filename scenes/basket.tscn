@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://3cwlp8i7y2cv"]
+
+[ext_resource type="Script" uid="uid://bcp8quis52hbp" path="res://scripts/basket.gd" id="1_0xmcu"]
+[ext_resource type="Texture2D" uid="uid://bplgx7xyuivxx" path="res://sprites/pixel/basket.png" id="2_idgsc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o74ig"]
+atlas = ExtResource("2_idgsc")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1l7w"]
+atlas = ExtResource("2_idgsc")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lg5c3"]
+atlas = ExtResource("2_idgsc")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qgumq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o74ig")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1l7w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lg5c3")
+}],
+"loop": 1,
+"name": &"basket",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_avspb"]
+size = Vector2(83.86363, 43.022766)
+
+[node name="Basket" type="CharacterBody2D" unique_id=2040592164 groups=["basket"]]
+position = Vector2(256, 588)
+script = ExtResource("1_0xmcu")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1814601199]
+position = Vector2(11.000004, -6.5000067)
+scale = Vector2(3.7500002, 1.9687504)
+sprite_frames = SubResource("SpriteFrames_qgumq")
+animation = &"basket"
+autoplay = "basket"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1526840125]
+position = Vector2(10.875, -8.337524)
+scale = Vector2(1.1, 1.1)
+shape = SubResource("RectangleShape2D_avspb")
